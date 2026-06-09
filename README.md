@@ -53,9 +53,17 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Delete report definition, Get report definition, Put update report definition, Post import application usage, Get list report definitions, Post put report definition |
+<details>
+<summary><b>Default</b> (6 operations)</summary>
+
+- Delete Report Definition
+- Get Report Definition
+- Put Update Report Definition
+- Post Import Application Usage
+- Get List Report Definitions
+- Post Put Report Definition
+
+</details>
 
 ---
 

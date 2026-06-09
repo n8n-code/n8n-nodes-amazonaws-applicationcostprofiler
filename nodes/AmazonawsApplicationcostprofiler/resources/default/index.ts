@@ -109,7 +109,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Report Id",
+			"displayName": "Report ID",
 			"name": "reportId",
 			"required": true,
 			"description": "Required. ID of the report to delete.",
@@ -171,7 +171,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Report Id",
+			"displayName": "Report ID",
 			"name": "reportId",
 			"required": true,
 			"description": "ID of the report to retrieve.",
@@ -233,7 +233,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Report Id",
+			"displayName": "Report ID",
 			"name": "reportId",
 			"required": true,
 			"description": "Required. ID of the report to update.",
@@ -588,7 +588,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Report Id",
+			"displayName": "Report ID",
 			"name": "reportId",
 			"type": "string",
 			"default": "",

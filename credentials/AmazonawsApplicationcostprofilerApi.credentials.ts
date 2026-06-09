@@ -8,7 +8,7 @@ import type {
 export class AmazonawsApplicationcostprofilerApi implements ICredentialType {
 	name = 'N8nDevAmazonawsApplicationcostprofilerApi';
 
-	displayName = 'amazonaws-applicationcostprofiler API';
+	displayName = 'Amazonaws Applicationcostprofiler API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsApplicationcostprofiler/amazonaws-applicationcostprofiler.png', dark: 'file:../nodes/AmazonawsApplicationcostprofiler/amazonaws-applicationcostprofiler.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsApplicationcostprofilerApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://application-cost-profiler.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-applicationcostprofiler API server',
+			description: 'The base URL of your Amazonaws Applicationcostprofiler API server',
 		},
 		{
 			displayName: 'API Key',

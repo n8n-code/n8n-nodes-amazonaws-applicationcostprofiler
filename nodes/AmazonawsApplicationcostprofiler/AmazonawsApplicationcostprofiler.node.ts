@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsApplicationcostprofiler implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-applicationcostprofiler',
+		displayName: 'Amazonaws Applicationcostprofiler',
 		name: 'N8nDevAmazonawsApplicationcostprofiler',
 		icon: { light: 'file:./amazonaws-applicationcostprofiler.png', dark: 'file:./amazonaws-applicationcostprofiler.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'This reference provides descriptions of the AWS Application Cost Profiler API. The AWS Application Cost Profiler API provides programmatic access to view, create, update, and delete appli..',
-		defaults: { name: 'amazonaws-applicationcostprofiler' },
+		description: 'AWS Application Cost Profiler API reference for programmatic access.',
+		defaults: { name: 'Amazonaws Applicationcostprofiler' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
